@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zinc-rapids"
+version = "0.1.0"
+description = "Zinc Rapids is a dodging game with Frog Hop movement, Falling Rocks as hazards and Distance Ramp rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Python, native desktop window (tkinter); covered by tests, no extra dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+classifiers = ["License :: OSI Approved :: MIT License", "Programming Language :: Python :: 3"]
+
+[project.scripts]
+zinc-rapids = "zinc_rapids.__main__:main"
+
+[tool.setuptools]
+packages = ["zinc_rapids"]

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zinc Rapids</title>
+<meta name="description" content="Zinc Rapids is a dodging game with Frog Hop movement, Falling Rocks as hazards and Distance Ramp rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Python, native desktop window (tkinter); covered by tests, no extra dependencies.">
+<style>
+:root { color-scheme: light dark; --accent: #2563eb; }
+body { margin: 0; font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; background: Canvas; color: CanvasText; }
+main { max-width: 760px; margin: 0 auto; padding: 40px 18px 80px; }
+h1 { font-size: 2.2rem; margin: 0 0 .4em; }
+h2 { margin-top: 2em; padding-bottom: .2em; border-bottom: 1px solid color-mix(in srgb, currentColor 20%, transparent); }
+a { color: var(--accent); }
+code { font: .9em ui-monospace, Menlo, Consolas, monospace; background: color-mix(in srgb, currentColor 10%, transparent); padding: .1em .35em; border-radius: 4px; }
+pre { background: color-mix(in srgb, currentColor 8%, transparent); padding: 14px; border-radius: 8px; overflow-x: auto; }
+pre code { background: none; padding: 0; }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; padding: 6px 10px; border: 1px solid color-mix(in srgb, currentColor 20%, transparent); }
+</style>
+</head>
+<body>
+<main>
+<h1>Zinc Rapids</h1>
+<p>Zinc Rapids is a dodging game with Frog Hop movement, Falling Rocks as hazards and Distance Ramp rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Python, native desktop window (tkinter); covered by tests, no extra dependencies.</p>
+<p><strong>Works on:</strong> Linux only. <strong>Edition:</strong> Python, native desktop window (tkinter).</p>
+<h2>How it plays</h2>
+<table>
+<tr><th>Part</th><th>Choice</th><th>What it does</th></tr>
+<tr><td>Movement</td><td>Frog Hop</td><td>One hop in any direction</td></tr>
+<tr><td>Rules</td><td>Distance Ramp</td><td>Survive as long as you can while it speeds up</td></tr>
+<tr><td>Hazards</td><td>Falling Rocks</td><td>Rocks that rain down faster over time</td></tr>
+<tr><td>Look</td><td>Cartoon</td><td>Round, friendly shapes with bold outlines</td></tr>
+<tr><td>Theme</td><td>Crimson Grid</td><td>Accent colour #FF426E</td></tr>
+</table>
+<p>Dodge everything and last as long as you can. It keeps getting faster. The field is 15 by 16 cells. The game gets faster with every level, your best score is saved, and a game ends when you lose or after at most 682 ticks. Games are deterministic: the same <code>--seed</code> always plays out the same way. All sounds and the music are synthesized by the program; no audio files are shipped.</p>
+<h2>Play</h2>
+<p>You need <a href="https://www.python.org/downloads/">Python</a> 3.9 or newer with tkinter, which is included in the standard installers for Windows and macOS. On Linux install it with <code>sudo apt install python3-tk</code>. Nothing else is needed. In this folder:</p>
+<pre><code>python3 main.py</code></pre>
+<p>A window opens. Arrow keys or W A S D to move. Hold a key to keep moving. Press <code>Space</code> to pause and <code>M</code> to mute. Options: <code>--seed N</code> replays a game, <code>--no-sound</code> plays silently, <code>--smoke</code> runs a quick self check.</p>
+<h2>Development</h2>
+<pre><code>python3 -m unittest discover -s tests
+python3 main.py --smoke</code></pre>
+<h2>License</h2>
+<p>MIT, see <a href="../LICENSE">LICENSE</a>.</p>
+</main>
+</body>
+</html>

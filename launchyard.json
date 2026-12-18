@@ -1,0 +1,93 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Zinc Rapids",
+    "slug": "zinc-rapids",
+    "genre": "runner",
+    "seed": 652274067,
+    "os_target": "linux",
+    "edition": "python-desktop",
+    "language": "python",
+    "components": {
+      "hazard": {
+        "slot": "hazard",
+        "id": "falling_rocks",
+        "name": "Falling Rocks",
+        "desc": "Rocks that rain down faster over time"
+      },
+      "movement": {
+        "slot": "movement",
+        "id": "frog_hop",
+        "name": "Frog Hop",
+        "desc": "One hop in any direction"
+      },
+      "rules": {
+        "slot": "rules",
+        "id": "distance_ramp",
+        "name": "Distance Ramp",
+        "desc": "Survive as long as you can while it speeds up",
+        "extra": {
+          "controls": "Arrow keys or W A S D to move. Hold a key to keep moving.",
+          "intro": "Dodge everything and last as long as you can. It keeps getting faster."
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "cartoon",
+        "name": "Cartoon",
+        "desc": "Round, friendly shapes with bold outlines",
+        "extra": {
+          "font": "\"Trebuchet MS\", \"Comic Sans MS\", \"Chalkboard SE\", sans-serif",
+          "frame": "solid",
+          "radius": "24px"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "crimson_grid",
+        "name": "Crimson Grid",
+        "desc": "Crimson on dark wine, sharp saw-wave sound",
+        "extra": {
+          "accent": "#FF3366",
+          "bg": "#1A050B",
+          "danger": "#FFD166",
+          "root": "98.0",
+          "scale": "0, 2, 3, 5, 7, 8, 10",
+          "tempo": "136",
+          "text": "#FFD9E2",
+          "wave": "Saw"
+        }
+      }
+    },
+    "params": {
+      "hazards": 2,
+      "height": 16,
+      "hue_shift": 1,
+      "lanes": 5,
+      "targets": 3,
+      "tick_ms": 99,
+      "tone_shift": 3,
+      "turn_limit": 682,
+      "width": 15
+    },
+    "description": "Zinc Rapids is a dodging game with Frog Hop movement, Falling Rocks as hazards and Distance Ramp rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Python, native desktop window (tkinter); covered by tests, no extra dependencies."
+  },
+  "fingerprint": "2c255c50108c9b638c0d789fd0540171be1d73a939296da0935b00e5f7fcf89d",
+  "files": [
+    "pyproject.toml",
+    "main.py",
+    "zinc_rapids/__init__.py",
+    "zinc_rapids/__main__.py",
+    "zinc_rapids/base.py",
+    "zinc_rapids/game.py",
+    "zinc_rapids/audio.py",
+    "zinc_rapids/ui.py",
+    "tests/test_game.py",
+    "README.md",
+    ".gitignore",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
